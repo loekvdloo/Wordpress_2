@@ -1,0 +1,22 @@
+[26-Nov-2026 09:41:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function is_user_logged_in() in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\admin-bar.php:1448
+Stack trace:
+#0 C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\admin-bar.php(81): is_admin_bar_showing()
+#1 C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\class-wp-hook.php(353): wp_admin_bar_render('')
+#2 C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\class-wp-hook.php(377): WP_Hook->apply_filters('', Array)
+#3 C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\plugin.php(523): WP_Hook->do_action(Array)
+#4 C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php(3473): do_action('wp_body_open')
+#5 C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php(8): wp_body_open()
+#6 C:\Users\loek\Local Sites\wordpress2\app\public\wp-settings.php(597): include_once('C:\\Users\\loek\\L...')
+#7 C:\Users\loek\Local Sites\wordpress2\app\public\wp-config.php(103): require_once('C:\\Users\\loek\\L...')
+#8 C:\Users\loek\Local Sites\wordpress2\app\public\wp-load.php(50): require_once('C:\\Users\\loek\\L...')
+#9 C:\Users\loek\Local Sites\wordpress2\app\public\wp-blog-header.php(13): require_once('C:\\Users\\loek\\L...')
+#10 C:\Users\loek\Local Sites\wordpress2\app\public\index.php(17): require('C:\\Users\\loek\\L...')
+#11 {main}
+  thrown in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\admin-bar.php on line 1448
+[26-Nov-2026 09:48:44 UTC] PHP Parse error:  syntax error, unexpected token "function" in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 10
+[26-Nov-2026 09:49:03 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
+[26-Nov-2026 09:49:25 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
+[26-Nov-2026 09:49:26 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
+[26-Nov-2026 09:49:27 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
+[26-Nov-2026 09:49:29 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
+[26-Nov-2026 09:49:29 UTC] PHP Fatal error:  Cannot redeclare wp_footer() (previously declared in C:\Users\loek\Local Sites\wordpress2\app\public\wp-includes\general-template.php:3451) in C:\Users\loek\Local Sites\wordpress2\app\public\wp-content\plugins\plugin_weer\plugin.php on line 15
